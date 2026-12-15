@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=https://geoquimica-uff.com.br/resolucoes-e-normativas/">
+    <link rel="canonical" href="https://geoquimica-uff.com.br/resolucoes-e-normativas/">
+    <title>Redirecionando...</title>
+    <script>
+        window.location.replace("https://geoquimica-uff.com.br/resolucoes-e-normativas/");
+    </script>
+</head>
+<body>
+    <p>Redirecionando para a nova página.</p>
+    <p>Caso não seja redirecionado automaticamente, 
+        <a href="https://geoquimica-uff.com.br/resolucoes-e-normativas/">clique aqui</a>.
+    </p>
+</body>
+</html>
